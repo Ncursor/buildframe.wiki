@@ -6,7 +6,7 @@ The Data module is used for storing and editing data that can be shared between 
 
 ## SetData
 
-Used to set Data in a database, use `nil` to use the global database
+Use to set Data in a database, use `nil` to use the global database
 
 ### Parameters
 
@@ -17,7 +17,41 @@ Used to set Data in a database, use `nil` to use the global database
 |Database |string?|
 
 ### Example
+```lua
+BFData:SetData("Health",100,"Player")
+```
+
+## NewValue
+
+Set Value in a valuebase, use `nil` to use the global valuebase, Type can be any Roblox value type
+
+### Parameters
+
+|Parameter|Type   |
+|---------|-------|
+|Key      |string |
+|Type     |string |
+|Data     |any    |
+|Database |string?|
+
+### Example
 
 ```lua
-BFData:SetData(Health,100,Player)
+BFData:NewValue(Health,Int,100,)
+```
+
+## NewDatabase
+
+Create a new Database
+
+### Parameters
+
+|Parameter|Type   |
+|---------|-------|
+|Name     |string |
+
+### Example
+
+```lua
+BFData:NewDatabase("Health")
 ```

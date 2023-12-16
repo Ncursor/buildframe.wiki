@@ -71,3 +71,9 @@ Create a new Valuebase
 ```lua
 BFData:NewValuebase("Health")
 ```
+
+# Properties
+
+## GlobalData
+
+Returns the Global Database

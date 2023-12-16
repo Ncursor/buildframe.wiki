@@ -55,3 +55,19 @@ Create a new Database
 ```lua
 BFData:NewDatabase("Health")
 ```
+
+## NewValuebase
+
+Create a new Valuebase
+
+### Parameters
+
+|Parameter|Type   |
+|---------|-------|
+|Name     |string |
+
+### Example
+
+```lua
+BFData:NewValuebase("Health")
+```

@@ -6,5 +6,5 @@ This page highlights the Compatibilities with other Build Island API/Modkit fram
 |Spark|❓          |Kiloe  |
 |Vanilla| ⚙️         |Toybox |
 
-❓Investigating
+❓Investigating<br>
 ⚙️ Based upon

@@ -1,1 +1,1 @@
-[<kbd> <br> Home <br> </kbd>](Home)
+[<kbd> <br> Home <br> </kbd>](Home) [<kbd> <br> Compatibility <br> </kbd>](Compatibility) 

@@ -1,2 +1,1 @@
-|[HOME](github.com/Ncursor/buildframe/wiki)|
-|-|
+[<kbd> <br> Home <br> </kbd>](Home)

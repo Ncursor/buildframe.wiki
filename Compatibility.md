@@ -14,6 +14,6 @@ This page highlights the Compatibilities with other Build Island API/Modkit fram
 
 ❓Investigating<br>
 ⚙️Required<br>
-❌Incompatible<br>
+❌Incompatible
 - 🔧 BuildFrame Core
 - 🔨 BuildFrame API

@@ -12,8 +12,8 @@ This page highlights the Compatibilities with other Build Island API/Modkit fram
 |--------|:-----------:|-------|
 |Tekkit 3|❌🔧         |tekker |
 
-❓Investigating</br>
-⚙️Required</br>
-❌Incompatible</br>
+❓Investigating<br>
+⚙️Required<br>
+❌Incompatible<br>
 - 🔧 BuildFrame Core
 - 🔨 BuildFrame API

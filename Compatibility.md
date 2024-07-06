@@ -20,3 +20,4 @@ This page highlights the Compatibilities with other Build Island API/Modkit fram
 - 🔧 BuildFrame Core
 - 🔨 BuildFrame API
 - 💰 BuildFrame Eco
+- 👮🏻 BuildFrame Anti-Cheat
